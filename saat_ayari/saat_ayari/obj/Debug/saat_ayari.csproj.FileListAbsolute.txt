@@ -1,0 +1,7 @@
+C:\Users\Sevilay\Documents\SharpDevelop Projects\saat_ayari\saat_ayari\obj\Debug\saat_ayari.csprojResolveAssemblyReference.cache
+C:\Users\Sevilay\Documents\SharpDevelop Projects\saat_ayari\saat_ayari\obj\Debug\saat_ayari.MainForm.resources
+C:\Users\Sevilay\Documents\SharpDevelop Projects\saat_ayari\saat_ayari\obj\Debug\saat_ayari.csproj.GenerateResource.Cache
+C:\Users\Sevilay\Documents\SharpDevelop Projects\saat_ayari\saat_ayari\bin\Debug\saat_ayari.exe
+C:\Users\Sevilay\Documents\SharpDevelop Projects\saat_ayari\saat_ayari\bin\Debug\saat_ayari.pdb
+C:\Users\Sevilay\Documents\SharpDevelop Projects\saat_ayari\saat_ayari\obj\Debug\saat_ayari.exe
+C:\Users\Sevilay\Documents\SharpDevelop Projects\saat_ayari\saat_ayari\obj\Debug\saat_ayari.pdb
